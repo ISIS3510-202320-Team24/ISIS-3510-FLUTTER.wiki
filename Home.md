@@ -1,3 +1,3 @@
 Welcome to the ISIS-3510-FLUTTER wiki!
 
-[App Report!](https://github.com/ISIS-3510/ISIS-3510-SWIFT/wiki#:~:text=Find%20a%20page%E2%80%A6-,Home,-MS2)
+[App Report!](https://github.com/ISIS3510-202320-Team24/ISIS-3510-FLUTTER/wiki/App-Report-1)
