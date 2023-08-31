@@ -7,7 +7,7 @@ App Report
 3. Bussines Questions
 
 * Type 2
--
+- What are the sections of the application that users access the most?
 -
 * Type 4
 - What are the amiibos preferred by users?
