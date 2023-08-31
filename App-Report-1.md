@@ -10,4 +10,4 @@ App Report
 -
 -
 * Type 4
--
+- What are the amiibos preferred by users?
