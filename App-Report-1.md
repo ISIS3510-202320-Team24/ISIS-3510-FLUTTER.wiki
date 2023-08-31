@@ -1,10 +1,10 @@
 App Report 
 
-1. App Description
+## 1. App Description
 
-2. Repository Description
+## 2. Repository Description
 
-3. Bussines Questions
+## 3. Bussines Questions
 
 * Type 2
 - What are the sections of the application that users access the most?
