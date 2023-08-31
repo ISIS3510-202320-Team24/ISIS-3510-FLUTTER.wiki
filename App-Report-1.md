@@ -9,6 +9,7 @@ App Report
 3.1  BQs Type 2
 
 *  What are the sections of the application that users access the most?
+![owned]()
 *  Are the different colors used in the application user friendly?
 
 3.2 BQ Type 4
