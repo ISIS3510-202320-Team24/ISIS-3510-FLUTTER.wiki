@@ -7,9 +7,12 @@ App Report
 ## 3. Bussines Questions
 
 3.1  BQs Type 2
+
 *  What are the sections of the application that users access the most?
 *  In which section of the application do users spend the most time?
+
 3.2 BQ Type 4
+
 - What are the amiibos preferred by users?
 
 A possible source of data for this BQ could be a column in the database where the Amiibos are listed containing the total number of purchases for each item.
