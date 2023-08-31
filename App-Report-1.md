@@ -9,7 +9,11 @@ App Report
 3.1  BQs Type 2
 
 *  What are the sections of the application that users access the most?
+
+<img src="https://github.com/ISIS3510-202320-Team24/ISIS-3510-FLUTTER/blob/main/Img%20Amiibo/WhatsApp%20Image%202023-08-31%20at%206.12.58%20PM.jpeg" width="200px" />
+
 <img src="https://github.com/ISIS3510-202320-Team24/ISIS-3510-FLUTTER/blob/main/Img%20Amiibo/WhatsApp%20Image%202023-08-31%20at%206.12.58%20PM%20(1).jpeg" width="200px" />
+
 
 *  Are the different colors used in the application user friendly?
 
