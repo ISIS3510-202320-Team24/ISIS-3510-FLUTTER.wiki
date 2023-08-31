@@ -7,7 +7,7 @@ App Report
 3. Bussines Questions
 
 * Type 2
-##-
-##-
+-
+-
 * Type 4
 -
