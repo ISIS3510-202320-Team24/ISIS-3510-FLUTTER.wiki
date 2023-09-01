@@ -20,6 +20,8 @@ The three most used screens are: the main screen where all the amiibos are locat
 
 *  Are the different colors used in the application user friendly?
 
+The application uses the colors: #000000 (black) #434202(dark brown-greenish) #0B4A15 (dark green)
+
 3.2 BQ Type 4
 
 - What are the amiibos preferred by users?
