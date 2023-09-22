@@ -14,25 +14,13 @@ We find interesting this app firstly because it fits with the requirements for t
 
 3.1  BQs Type 2
 
-*  What are the sections of the application that users access the most?
+*  based on the amiibo a user has previously acquired, which amiibo are they likely to acquire in the future?
 
-A possible data source for this BQ is the stats and analysis from the user interacting with the different views in the app.
+A possible data source for this BQ is the list of amiibo purchased by a user.
 
-The three most used screens are: the main screen where all the amiibos are located, the acquired view which is accessed through a sidebar and the wanted view which is also accessed through the sidebar.
+*  Considering the frequency of user interactions, are there specific time periods during the week when they are most active on the platform?
 
-<img src="https://github.com/ISIS3510-202320-Team24/ISIS-3510-FLUTTER/blob/main/Img%20Amiibo/WhatsApp%20Image%202023-08-31%20at%206.12.58%20PM.jpeg" width="200px" />
-
-<img src="https://github.com/ISIS3510-202320-Team24/ISIS-3510-FLUTTER/blob/main/Img%20Amiibo/WhatsApp%20Image%202023-08-31%20at%206.12.58%20PM%20(1).jpeg" width="200px" />
-
-<img src="https://github.com/ISIS3510-202320-Team24/ISIS-3510-FLUTTER/blob/main/Img%20Amiibo/WhatsApp%20Image%202023-08-31%20at%206.12.59%20PM.jpeg" width="200px" />
-
-*  Are the different themes used in the application user friendly?
-
-A possible data source for this BQ is the stats and analysis from the user interacting with the view that allows to change the themes of the app.
-
-The application has the following themes:
-
-![imagen](https://github.com/ISIS3510-202320-Team24/ISIS-3510-FLUTTER/assets/69648390/ad8d444a-c916-4491-b1a7-d1c6f51eb724)
+A possible data source for this BQ is the logs of user activity and usage of the application 
 
 3.2 BQ Type 4
 
