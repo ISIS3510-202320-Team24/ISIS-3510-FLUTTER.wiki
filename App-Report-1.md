@@ -20,7 +20,7 @@ A possible data source for this BQ is the list of amiibo purchased by a user.
 
 *  Considering the frequency of user interactions, are there specific time periods during the week when they are most active on the platform?
 
-A possible data source for this BQ is the logs of user activity and usage of the application 
+A possible data source for this BQ is the logs of user activity and usage of the application.
 
 3.2 BQ Type 4
 
